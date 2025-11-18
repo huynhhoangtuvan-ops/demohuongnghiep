@@ -1,0 +1,11 @@
+D:\tulamthu\HuongNghiep\Domain\bin\Debug\net8.0\Domain.deps.json
+D:\tulamthu\HuongNghiep\Domain\bin\Debug\net8.0\Domain.dll
+D:\tulamthu\HuongNghiep\Domain\bin\Debug\net8.0\Domain.pdb
+D:\tulamthu\HuongNghiep\Domain\obj\Debug\net8.0\Domain.GeneratedMSBuildEditorConfig.editorconfig
+D:\tulamthu\HuongNghiep\Domain\obj\Debug\net8.0\Domain.AssemblyInfoInputs.cache
+D:\tulamthu\HuongNghiep\Domain\obj\Debug\net8.0\Domain.AssemblyInfo.cs
+D:\tulamthu\HuongNghiep\Domain\obj\Debug\net8.0\Domain.csproj.CoreCompileInputs.cache
+D:\tulamthu\HuongNghiep\Domain\obj\Debug\net8.0\Domain.dll
+D:\tulamthu\HuongNghiep\Domain\obj\Debug\net8.0\refint\Domain.dll
+D:\tulamthu\HuongNghiep\Domain\obj\Debug\net8.0\Domain.pdb
+D:\tulamthu\HuongNghiep\Domain\obj\Debug\net8.0\ref\Domain.dll
